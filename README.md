@@ -10,4 +10,4 @@ A text-classification project focused on identifying depression-related signals 
 
 ## Approaches & Models
 - **Classical Baselines:** TF-IDF feature extraction with `LogisticRegression` and `LinearSVC`, including inspection of top predictive n-grams/words.
-- **Deep Learning / Transformers:** Sequence and transformer experimentation `DistilBERT).
+- **Deep Learning / Transformers:** Sequence and transformer experimentation with `DistilBERT`.
