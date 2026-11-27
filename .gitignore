@@ -1,0 +1,14 @@
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.h5
+*.ckpt
+depression_distilbert/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+data/
+*.csv
